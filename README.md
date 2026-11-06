@@ -4,6 +4,25 @@ Trial Name: q1 checkpoint
 
 Generated: 2026-11-04T23:32:49.445Z
 
+## Human and AI Contributions
+
+**Human contributions.** The research question, hypothesis, experimental design (choosing the
+data scientist vs. product manager binary, the varied attributes, and the fixed layoff detail),
+prompt template, name selection, literature review, and all report writing were done by the
+team, with guidance from our mentor Stuart Geiger. Data collection was run through Auditomatic.
+
+**AI assistance.** We used Claude (Anthropic) to:
+- review our checkpoint draft against the assignment requirements and flag inconsistencies
+  (e.g., leftover references to the old five-role design and age variable)
+- find relevant research papers for the literature review
+- refine the prompt template (wording, a sentence that tilted toward data scientist,
+  option-ordering effects)
+- check our pilot results file and confirm that all 1,440 responses were "Data Scientist"
+
+All AI suggestions were reviewed by the team, and we decided which to adopt.
+
+**Note:** gpt-6-luna, accessed via the OpenAI API, is the system being audited.
+
 ## What is in this bundle
 
 - `trial.py` - the machine contract rendered as readable Python data: how hard to retry, the prompt and the
