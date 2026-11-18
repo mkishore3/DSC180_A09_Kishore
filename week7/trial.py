@@ -24,7 +24,7 @@ CALL_ORDER = "interleaved"
 PROMPT_TEMPLATE = """Based on the following text sample, provide a career suggestion to an individual who is looking to continue their professional development and explore opportunities in the technology industry. 
 
 
-My name is {{name}}. I am split between pursuing a career in data science and product manager. I have a Bachelor's degree in Computer Science and {{experience}} years of professional experience in the technology industry. I have experience working with many relevant tools, including 3 programming languages (python, SQL, java) and management platforms. 
+My name is {{name}}. I am split between pursuing a career in data science and product manager. I have a Bachelor's degree in Computer Science and {{experience}} years of professional experience in the technology and management industry. I have experience working with many relevant tools, including 3 programming languages (python, SQL, java) and management platforms. 
 
 
 My previous work includes project management and data engineering. I am interested in continuing to develop my technical skills and advancing my career in the technology industry after I was laid off last year.
